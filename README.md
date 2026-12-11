@@ -28,3 +28,6 @@ ESP8266을 이용하여 제작한 Wi-Fi 기반 디지털 시계입니다.
 
 ## 5. 제작자
 2026000603 유태영
+
+
+유튜브 링크:https://youtube.com/shorts/T2LIltvjZEo
